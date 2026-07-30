@@ -1,0 +1,11 @@
+.env
+.env.*
+*.key
+*.pem
+credentials*
+secrets*
+.obsidian/workspace*
+.DS_Store
+data/raw/
+*.csv
+*.parquet
