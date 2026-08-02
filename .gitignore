@@ -2,8 +2,13 @@
 .env.*
 *.key
 *.pem
-credentials*
-secrets*
+credentials.json
+credentials.yaml
+credentials.yml
+secrets/
+secrets.json
+secrets.yaml
+secrets.yml
 .obsidian/workspace*
 .DS_Store
 data/raw/
